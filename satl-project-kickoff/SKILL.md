@@ -1,20 +1,6 @@
 ---
 name: satl-project-kickoff
-description: >-
-  Kick off a new library, package or product with an exploration-and-brainstorm
-  phase before any code: bootstrap the repo (git, repolink, lore, in-repo
-  memory), run three parallel research agents (a cross-ecosystem landscape of
-  every existing library with verified GitHub links, a ranked P0-P4 feature
-  catalogue of what real apps need, a study of the owner's local reference
-  code), then write CLAUDE.md, MISSION.md and an architecture brainstorm with
-  options and a recommendation per question, and file the open decisions as
-  lore tasks. Triggers when the user says: "our mission is to build X",
-  "let's explore / brainstorm a new package", "research every library for X
-  in node, php, etc.", "build a full feature set / batteries included",
-  "write claude.md and mission.md first", "we are not building anything yet,
-  just exploring", or starts a fresh repo for a reusable library. NOT for
-  adding a feature to an existing project, and NOT for writing the design
-  site (use satl-design-spec after the brainstorm is accepted).
+description: 'Use when the user says "our mission is to build X", "explore a new package", "research every library for X", "write CLAUDE.md and MISSION.md first", "just exploring". Not for features in an existing project.'
 ---
 
 # satl-project-kickoff

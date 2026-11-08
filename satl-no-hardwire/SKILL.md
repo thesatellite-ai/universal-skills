@@ -1,15 +1,6 @@
 ---
 name: satl-no-hardwire
-description: >-
-  Never hard-wire one model where users will need many. Use when designing or
-  reviewing anything that embodies a policy or model (permissions and roles,
-  storage, identity sources, ID formats, delivery channels, encryption keys,
-  rate limiting, error formats, UI templates, pricing, workflow, scheduling),
-  when the user says "hardwired", "pluggable", "make it swappable", "what if a
-  user wants X instead", or asks to audit a codebase for hard-wires. Adopts the
-  rule into the project, runs a read-only audit with file:line findings ranked
-  by who they block, then fixes only what the user picks — default behaviour
-  unchanged, tests proven by breaking the code.
+description: 'Use when the user says "hardwired", "pluggable", "swappable", "what if a user wants X instead", or when designing roles, storage, identity, IDs, channels or pricing. Not for code style (use satl-code-standards).'
 ---
 
 # satl-no-hardwire

@@ -1,7 +1,6 @@
 ---
 name: satl-design-spec
-description: >-
-  Write a project's design as a small readable site instead of one long spec: an overview of every feature on one screen (generated from the guide), a one-page "why", diagrams at a few zoom levels, one example followed step by step, a guide where every feature is problem → fix → example, a cookbook of real tasks with every file in full and the exact output, and a decisions page. Ships the `design-spec` tool that scaffolds, builds and checks it. Triggers when the user says: "design spec", "spec first", "design doc", "write the spec", "I want to see the whole design at once", "I can't understand the spec", "how will it all work", "show me how the features fit together", "cookbook", "examples for the design", "make the spec readable", "turn this long spec into something I can read", "plan a new library/app/CLI before coding". Also use to convert an existing long spec into this form. NOT for tracking work (tasks live in lore), and NOT for public product docs of something already shipped.
+description: 'Use when the user wants a design written as a small site: "design site", "write the spec as pages", "overview of every feature". Not for a short spec (write it in the notes) or the brainstorm phase (use satl-project-kickoff).'
 argument-hint: "[new|convert|update|review] — new starts a design from an idea; convert turns an existing spec into the site; update edits and rebuilds; review walks unreviewed decisions with the user"
 allowed-tools:
   - Bash

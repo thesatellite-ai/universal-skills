@@ -1,16 +1,6 @@
 ---
 name: satl-ship-repo
-description: >-
-  Orchestrator for launching/polishing an open-source repo to a consistent
-  "ready to show the world" bar. Reads one brand.json manifest and runs the
-  satl launch skills in order: brand assets, README (logo + SEO + pitch), OSS
-  hygiene files (LICENSE/CONTRIBUTING/CHANGELOG/etc.), GitHub repo metadata,
-  and (for thesatellite-ai projects) the khanakia.com/apps card. Triggers when
-  the user says: "ship this repo", "launch this project", "polish this repo",
-  "make this repo presentable / release-ready / open-source-ready", "do the
-  whole branding + readme + license pass", "set up brand.json", or names a new
-  repo to bring up to standard. Use this when the user wants the FULL pass; for
-  one piece, invoke the specific satl-* skill directly.
+description: 'Use when the user says "ship this repo", "launch this project", "polish the repo", "brand.json", "logo", "README with badges", "add LICENSE/CONTRIBUTING", "set repo topics". Runs brand kit, README, OSS files and repo metadata. Not for a wrong favicon (use satl-favicon-audit).'
 argument-hint: "[init|run|status] — init writes brand.json; run executes all phases; status shows what's done"
 allowed-tools:
   - Bash
@@ -70,6 +60,8 @@ Minimum viable manifest:
 ### `run` — execute all phases
 
 Run the sub-skills **in this order** (later phases depend on earlier outputs). After each phase, summarize what changed; do not commit unless the user asked.
+
+The four sub-skills (`satl-brand-kit`, `satl-readme-pro`, `satl-oss-scaffold`, `satl-repo-meta`) are slash-only (`disable-model-invocation: true`), so they are not in the model's skill list and cannot be called through the Skill tool. Read each one's `SKILL.md` by path (`~/.claude/skills/<name>/SKILL.md`, which links to this collection) and follow it.
 
 1. **satl-brand-kit** — needs `brand.*`, `fonts`. Produces `brand/` (icons, favicon, wordmark, lockups, OG, tokens). Other phases reference these paths.
 2. **satl-readme-pro** — needs the brand assets (for the header) + `positioning`. Produces the polished README. Delegates the pitch copy to `satl-frontend-pitch` / `satl-homepage-positioning` when deeper positioning work is needed.

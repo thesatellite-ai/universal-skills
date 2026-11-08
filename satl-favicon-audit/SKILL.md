@@ -1,16 +1,6 @@
 ---
 name: satl-favicon-audit
-description: >-
-  Diagnose and fix why a website shows the wrong, default, or scaffold favicon
-  in Google Search results or the browser tab — broken web-manifest icon paths,
-  missing Google-compliant icon sizes, leftover React/Vite/Next/TanStack default
-  icons, or a stale Google cache. Triggers when the user says: "Google shows the
-  React/old/wrong icon", "favicon not updating in search", "fix the favicon",
-  "wrong favicon in Google", "site.webmanifest icons 404", "favicon shows the
-  default", "branded icon isn't showing", or "search result has the wrong logo".
-  Verifies the live site first (live-correct-but-Google-stale is the most common
-  case), then fixes real bugs and tells the user how to nudge a re-crawl. NOT for
-  designing the icon itself (use satl-brand-kit).
+description: 'Use when the wrong or default favicon shows in Google results or the tab: "favicon", "Google shows the Vite icon", "manifest icons". Not for designing a new logo (use satl-ship-repo).'
 argument-hint: "[audit|fix] — audit reports every issue; fix applies the corrections"
 allowed-tools:
   - Bash

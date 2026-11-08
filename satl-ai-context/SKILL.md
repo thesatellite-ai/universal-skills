@@ -1,10 +1,6 @@
 ---
 name: satl-ai-context
-description: >-
-  Generate a CLAUDE.md (AI context file) for a codebase so a fresh agent
-  session can work without verbal explanation. Use when the user says
-  "write/generate CLAUDE.md", "create the AI context file", "document this
-  project for the agent", "/init"-style bootstrap of agent context.
+description: 'Use when the user says "write CLAUDE.md", "generate the AI context file", "document this project for the agent". Use instead of /init. Not for saving session learnings (use lore).'
 ---
 
 # satl-ai-context

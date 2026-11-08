@@ -1,17 +1,6 @@
 ---
 name: satl-homepage-positioning
-description: >-
-  Diagnose and rewrite a product homepage / landing page for conversion using
-  the Fletch PMM positioning method (distilled from ~18 of their before/after
-  teardowns). Triggers when the user says: "rewrite my homepage", "improve my
-  landing page", "my hero is weak/vague", "why isn't my landing converting",
-  "critique my homepage", "make people sign up / install / subscribe", "write
-  the hero copy", "positioning", "messaging", "value proposition", "before and
-  after my homepage", or is building a new product/SaaS/extension landing page
-  and wants it to convert. Produces a diagnosis against a fixed rubric, new
-  hero copy options, a section-by-section spec, and before→after annotations.
-  NOT for: pure visual/UI design (use a frontend skill), interactive pitch
-  decks (use satl-frontend-pitch), blog/SEO article writing, or app UI copy.
+description: 'Use when the user says "rewrite my homepage", "landing page copy", "hero is weak", "positioning". Not for visual redesign (use hallmark).'
 ---
 
 # satl-homepage-positioning

@@ -1,14 +1,6 @@
 ---
 name: satl-research-closer
-description: >-
-  Turn scattered research, AI-agent dumps, and markdown planning docs into ONE
-  decision graph (IBIS questions/options/findings + ACH disconfirmation matrix),
-  then force closure. Use when the user is drowning in research/planning files,
-  re-prompting agents instead of deciding, has a folder of *.md (RESEARCH/MISSION/
-  COMPARISON/PLAN/FEATURES/TASKS) that never converges, asks "what did we decide /
-  why / what's still open", says "I can't decide", "compare these options",
-  "synthesize this research", "I keep researching and never finish", or pastes a
-  large research dump and wants a decision. NOT a decision oracle — a research-closer.
+description: 'Use when the user says "too many research docs", "force a decision", "close this research", or keeps re-prompting agents for more research. Not for starting research (use satl-project-kickoff).'
 ---
 
 # satl-research-closer

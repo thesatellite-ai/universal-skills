@@ -1,10 +1,6 @@
 ---
 name: satl-save-verbatim
-description: >-
-  Save the previous assistant message to a file exactly as written —
-  byte-for-byte, no edits. Use when the user says "save your last message to a
-  file", "write that verbatim", "save the previous response as-is", "dump that
-  to <path>".
+description: 'Use when the user says "save your last message to a file", "write that verbatim", "dump that to <path>".'
 ---
 
 # satl-save-verbatim

@@ -1,6 +1,6 @@
 ---
 name: satl-context-handoff
-description: Produce a complete, self-contained context/handoff document that lets a future agent (or human) resume a task with zero knowledge loss. Use when the user asks to "create a full context", "write a handoff doc", "document everything you did", "create a runbook", "so the next agent misses nothing", or at the end of any multi-step task (migration, deployment, refactor, investigation, build-out) worth capturing.
+description: 'Use when the user says "create a full context", "handoff doc", "runbook", "document everything you did", "so the next agent misses nothing". Not for small facts (use lore).'
 ---
 
 # satl-context-handoff
