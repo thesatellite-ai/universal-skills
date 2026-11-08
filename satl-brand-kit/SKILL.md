@@ -18,6 +18,7 @@ allowed-tools:
   - Write
   - Edit
   - Glob
+disable-model-invocation: true
 ---
 
 # satl-brand-kit

@@ -1,7 +1,6 @@
 ---
 name: satl-spec-promises
-description: >-
-  Turn every absolute promise in a project's spec or README ("never", "always", "refuses", "must not", "deterministic") into a tested one, and install a gate that fails the build when a promise is added without a test, reworded without updating its list, or loses its test. Also runs the sweep that finds the promises that are already false: each one probed against the built artifact, not the source. Ships the `spec-promises` CLI (stdlib python3, any language). Use when the user says "we have a good spec but keep finding bugs", "why do we keep discovering new bugs", "make sure the spec is actually tested", "verify the promises", "audit the spec against the code", "catch every regression", "is this 100% working", "every never in the spec needs a test", when starting a project from a spec, before a first release, or after a bug that contradicted something the spec promised. NOT for writing the spec itself (satl-design-spec) or for general code review.
+description: 'Use when the user says "test every promise", "never/always in the spec", "promise gate", or a spec has absolute claims without tests. Not for general test writing.'
 ---
 
 # satl-spec-promises

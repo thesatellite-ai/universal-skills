@@ -1,14 +1,6 @@
 ---
 name: satl-replay-checklist
-description: >-
-  Distill this session's recurring tasks, gotchas, and verification commands
-  into a single reusable markdown checklist that future-them (or another
-  agent) can REPLAY when standing up a similar project months later. Use
-  when the user says "make a checklist", "capture what we learned", "turn
-  this into a playbook", "prevent redundant tasks next time", "replay this
-  on the next project", "checklist this", or wraps up a project/session
-  with patterns they'll hit again. The output is a project-type playbook,
-  not a session log — it should kill re-learning.
+description: 'Use when the user says "make a checklist", "turn this into a playbook", "replay this on the next project", "I keep doing this". Not for one project''s facts (use lore).'
 ---
 
 # satl-replay-checklist

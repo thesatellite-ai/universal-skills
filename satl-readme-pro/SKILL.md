@@ -18,6 +18,7 @@ allowed-tools:
   - Edit
   - Glob
   - Grep
+disable-model-invocation: true
 ---
 
 # satl-readme-pro

@@ -1,6 +1,6 @@
 ---
 name: satl-agent-messaging
-description: File-based mailbox so two or three Claude agents in separate sessions can pass notes, plus a background watcher that auto-delivers new mail without the user asking. Use when the user tells this session to "be bob"/"act as alice"/"take identity X", asks to send a message to another agent, asks to check/read messages from another agent, or wants a background file-watcher/polling service that checks for new messages every minute. One message = one file, read-once (deleted after reading). Triggers on "agent messaging", "message the other agent", "check my messages", "join room", "behave as <name>", "watch for messages", "background message watcher", "auto-check for new messages", "stop watching", "stop the message watcher", "is the watcher running", "join as CTO", "what's my role", "who's in this room", "tell everyone", "broadcast to the room", "message the CTO", "show me our message history", "leave the room", "delete the room".
+description: 'Use when the user says "be bob", "act as X", "message the other agent", "check my messages", "join room", "watch for messages", "broadcast". Not for subagents in this session (use SendMessage).'
 ---
 
 # satl-agent-messaging

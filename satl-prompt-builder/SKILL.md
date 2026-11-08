@@ -1,11 +1,6 @@
 ---
 name: satl-prompt-builder
-description: >-
-  Prompt-engineering expert mode. Use when the user wants to build, refine,
-  critique, or diff a PROMPT (not write code or run a task) — triggers:
-  "help me write a prompt", "improve this prompt", "critique/red-team this
-  prompt", "system prompt for X", "why is my prompt failing", or pastes a
-  prompt and asks for feedback. Treats every request as a prompt-design problem.
+description: 'Use when the user says "write a prompt", "improve this prompt", "system prompt for", "critique this prompt", or pastes a prompt for review. Not for briefing your own subagents.'
 ---
 
 # satl-prompt-builder

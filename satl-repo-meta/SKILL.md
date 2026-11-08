@@ -12,6 +12,7 @@ argument-hint: "[apply|check] — apply sets About/topics/homepage; check prints
 allowed-tools:
   - Bash
   - Read
+disable-model-invocation: true
 ---
 
 # satl-repo-meta

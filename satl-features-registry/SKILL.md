@@ -1,11 +1,6 @@
 ---
 name: satl-features-registry
-description: >-
-  Keep a project's feature registry in sync with the code, atomically. Use in
-  any repo that maintains a features list/page (e.g. a features.tsx/json
-  registry) — when you build, ship, or change a feature, also patch the
-  registry in the SAME turn. Triggers: building/shipping/changing a feature in
-  a repo with a features registry; user prepends "[features] — <task>".
+description: 'Use when building or changing a feature in a repo that has a features registry (features.tsx/json), or the user writes "[features]". Not for CHANGELOG entries.'
 ---
 
 # satl-features-registry

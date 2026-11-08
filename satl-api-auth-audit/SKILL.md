@@ -1,13 +1,6 @@
 ---
 name: satl-api-auth-audit
-description: >-
-  Audit an API for operations that answer without a login, then close them by
-  inverting the default: one gate at the entry point, a short allowlist, and a
-  test that walks the whole schema. Use when the user says "none of the routes
-  are protected", "the API is open", "anyone can call this without a token",
-  "audit auth", "add an auth gate", "protect all routes", "check for
-  unauthenticated endpoints", "security audit the API", or before the first
-  public deploy of any backend with a GraphQL or REST surface.
+description: 'Use when the user says "routes are not protected", "API is open", "audit auth", "anonymous access", or before a first public deploy of an API. Not for general code review.'
 ---
 
 # satl-api-auth-audit

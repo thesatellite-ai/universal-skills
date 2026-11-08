@@ -1,19 +1,6 @@
 ---
 name: satl-code-standards
-description: >-
-  The standing engineering bar for every code change — load BEFORE writing or
-  editing code so the rules the user repeats every session are honored without
-  being retyped. Enforces four universal pillars: full type safety, zero
-  hardcoded strings for closed-set values, context-dense comments (so any new
-  AI session or human picks up the code with no lost context), and
-  modular/importable structure with no "AI slop". Language-agnostic and
-  project-agnostic. For the concrete frontend/backend stack rules, it points to
-  the project's own stack skills rather than hardcoding any library. Use when
-  the user says "make it typesafe", "no hardcoded strings", "comment
-  everything", "detailed comments", "organize this properly", "no AI slop",
-  "make it importable / reusable across projects", "follow my standards", "the
-  usual rules", or starts any non-trivial coding task. This skill is the source
-  of truth for "how we write code here."
+description: 'Use before writing or editing code, and when the user says "typesafe", "no hardcoded strings", "comment everything", "no AI slop", "optimize pass", "the usual rules". Not for stack choices (use ubgo-golang or ubgo-frontend).'
 ---
 
 # satl-code-standards
