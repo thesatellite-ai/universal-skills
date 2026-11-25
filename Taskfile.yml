@@ -24,9 +24,15 @@ tasks:
     cmds:
       - bash lint-skills.sh
 
+  names:
+    desc: Check tracked files for private names (needs the local word list; skips without it)
+    cmds:
+      - ./scripts/check-names.sh --all
+
   check:
     desc: Everything CI runs — lint plus every test suite
     cmds:
+      - task: names
       - task: lint
       - task: test
 

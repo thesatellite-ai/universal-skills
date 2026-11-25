@@ -136,3 +136,7 @@ A set of skills that take a bare repo to a consistent, open-source-ready state, 
 - Skill directory + frontmatter `name` both use the `satl-` prefix.
 - One `SKILL.md` per skill; supporting files (and a `README.md`) allowed alongside it.
 - Skills are self-contained (no cross-skill imports).
+
+## Names guard
+
+Before contributing, enable the repo's git hooks once per clone: `git config core.hooksPath .githooks`. They run `scripts/check-names.sh`, which blocks private names (clients, people, internal hosts) from commits, commit messages and pushes. It reads a word list kept outside the repo (`$NAMES_GUARD_FILE` or `~/.config/names-guard/terms.txt`) and skips with a warning when there is none. Run it over the whole tree with `scripts/check-names.sh --all`. Words that are legitimate in this repo go in `.github/names-allow.txt`.
