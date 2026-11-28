@@ -9,7 +9,7 @@ Starting a new reusable library well takes the same session every time: set up t
 ## What it does
 
 1. **Bootstraps the repo**: `git init` with a remote (so repolink can identify it), repolinks `CLAUDE.md`, `MISSION.md` and a private `docsi/` docs dir, initialises lore with a mission whose body keeps the original request verbatim, and points agent memory at an in-repo index.
-2. **Runs three research agents in parallel**, visible as named subagents: a cross-ecosystem **landscape** with every library's verified GitHub link, stars and status; a **feature catalogue** ranked P0 to P4 by how many real products ship each feature, with a core / adapter / plugin home per feature and an app-archetype table; and a study of the owner's **local reference code** and template project.
+2. **Runs three research agents in parallel**, as labelled background subagents: a cross-ecosystem **landscape** with every library's verified GitHub link, stars and status; a **feature catalogue** ranked P0 to P4 by how many real products ship each feature, with a core / adapter / plugin home per feature and an app-archetype table; and a study of the owner's **local reference code** and template project.
 3. **Writes `CLAUDE.md` and `MISSION.md`**, then folds the research evidence back into them.
 4. **Writes the architecture brainstorm** on request: one question per section, options with trade-offs, a recommendation each, disagreements between research docs shown side by side, and the riskiest idea named with a spike.
 5. **Verifies and tracks**: fact-checks its own claims, runs a formatting gate, files every open decision as a proposed lore task, and records the non-obvious findings in project memory.
