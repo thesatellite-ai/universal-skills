@@ -64,9 +64,9 @@ If lore or repolink is missing, skip that step, say so in one line, and never wr
 
 ## Phase 2 — Research, in parallel
 
-Launch the research as **named background subagents** in one message so they run concurrently and the user can watch them. Each agent writes its own doc directly (to save the coordinator's context) and returns a ~25-line summary. Prompts live in `templates/`; fill every `{{PLACEHOLDER}}`.
+Launch the research as **background subagents** in one message so they run concurrently. Start them without a `name` and with the model the user's rules ask for: where agent teams is enabled, a named call becomes a teammate that runs on the lead session's model and ignores the model asked for. The label in the table below goes in the call's description and in the agent's status file, so the user can still tell them apart. Each agent writes its own doc directly (to save the coordinator's context) and returns a ~25-line summary. Prompts live in `templates/`; fill every `{{PLACEHOLDER}}`.
 
-| Agent name | Template | Writes | Skip when |
+| Agent (label) | Template | Writes | Skip when |
 |---|---|---|---|
 | `<slug>-landscape` | `templates/agent-landscape.md` | `docsi/research/LANDSCAPE.md` | never |
 | `<slug>-features` | `templates/agent-features.md` | `docsi/research/FEATURES.md` | never |
@@ -121,7 +121,7 @@ Ask before starting it if the user has not already asked for it; it is the natur
 
 - Exploration only: no source code, no scaffolding, no generated packages.
 - Ask before anything outward-facing: pushing, creating the GitHub repo, posting anywhere.
-- Subagents are named and run in the background so the user sees them; never separate processes or sessions.
+- Subagents run in the background, labelled in their description and each keeping a short status file the user is pointed to; never separate processes or sessions. No `name` on the call when a specific model is required (see Phase 2).
 - One store for tasks and decisions (lore); docs hold design, not task lists.
 - The template project's patterns are adopted with a verdict each (as-is / adapt / don't), never wholesale.
 - Build primitives anyone could import: project-specific decisions (bucket names, tenant layout, framework choice) stay out of the core in every design option you recommend.
