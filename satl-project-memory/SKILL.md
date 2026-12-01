@@ -144,7 +144,7 @@ When answering from memory, always cite the chunk id, and always state a chunk's
 - **Supersede, never delete.** New chunk gets `supersedes: <old-id>`; old chunk's `status:` becomes `superseded`. History is why the store is trustworthy.
 - **Expire.** A chunk with `until:` gets checked when its area is next touched; if the condition is met, flip `status: expired` and note it in the superseding chunk.
 - **Compact.** When one topic accumulates roughly 7+ chunks, write a `type: map` roll-up chunk that summarises them and links their ids. Raw chunks stay — the roll-up is an entry point, not a replacement.
-- **Promote.** A chunk that has held true across several sessions and applies to *all* future work is no longer memory, it's a rule: promote it into `CLAUDE.md` (hand off to `satl-persist-context`) and mark the chunk `status: superseded` with a pointer to the rule.
+- **Promote.** A chunk that has held true across several sessions and applies to *all* future work is no longer memory, it's a rule: promote it into the project's rule store (a lore rule, or `CLAUDE.md`; `satl-persist-context` does this in its end-of-session sweep) and mark the chunk `status: superseded` with a pointer to the rule.
 
 ## Bootstrapping an existing project
 
@@ -204,5 +204,5 @@ Then add the pointer line to that project's `CLAUDE.md` (see *Bootstrapping* abo
 ## Relationship to neighbouring skills
 
 - **`satl-session-os`** is the *trigger* layer — it decides when bookkeeping must happen. This skill is the *storage and recall* layer it writes into. Use both together.
-- **`satl-persist-context`** is the promotion target — durable, always-true rules graduate out of memory into `CLAUDE.md`.
+- **`satl-persist-context`** is the end-of-session sweep — it writes into this store when the project has no other designated one, and promotes durable, always-true rules into the project's rule store.
 - **`satl-context-handoff`** is a one-shot, self-contained doc for resuming one specific task. This skill is the accumulating store across all tasks. Different jobs; a handoff doc may cite chunk ids.

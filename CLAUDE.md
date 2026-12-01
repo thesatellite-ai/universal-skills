@@ -85,7 +85,7 @@ The `description` field is therefore the most important line in a skill: it is t
 ## Skill families
 
 - **Repo launch** — `satl-ship-repo` orchestrates `satl-brand-kit`, `satl-readme-pro`, `satl-oss-scaffold`, `satl-repo-meta`, all reading one per-repo `brand.json` (schema at `satl-ship-repo/brand.schema.json`).
-- **Context and memory** — `satl-project-memory` (the store), `satl-session-os` (the discipline that decides *when* to write), `satl-persist-context` (promotes durable rules into `CLAUDE.md`), `satl-context-handoff` (one-shot resume doc), `satl-ai-context` (writes files like this one), `satl-replay-checklist`.
+- **Context and memory** — `satl-project-memory` (the store), `satl-session-os` (the discipline that decides *when* to write), `satl-persist-context` (end-of-session sweep into the project's designated store, plus handoff, session record and tasks), `satl-context-handoff` (one-shot resume doc), `satl-ai-context` (writes files like this one), `satl-replay-checklist`.
 - **Writing and design** — `satl-design-spec`, `satl-homepage-positioning`, `satl-frontend-pitch`, `satl-readme-pro`, `satl-filemark-docs`, `satl-prompt-builder`.
 - **Standalone** — `satl-code-standards`, `satl-research-closer`, `satl-favicon-audit`, `satl-features-registry`, `satl-agent-messaging`, `satl-save-verbatim`.
 
