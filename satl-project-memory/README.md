@@ -56,7 +56,7 @@ project-memory files vite.config.ts    # recall by path
 ## How it fits with the neighbours
 
 - **`satl-session-os`** decides *when* bookkeeping must happen; this skill is the store it writes into. Use both.
-- **`satl-persist-context`** is where durable rules go once they graduate out of memory.
+- **`satl-persist-context`** is the end-of-session sweep; it promotes durable rules into the project's rule store once they graduate out of memory.
 - **`satl-context-handoff`** is a one-shot doc for resuming one task; this is the accumulating store across all of them.
 
 ## When to use it
