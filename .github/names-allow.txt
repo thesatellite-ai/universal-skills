@@ -1,0 +1,3 @@
+# Words this repo legitimately uses that also appear on the private names list.
+# elif: the bash keyword (if/elif/else) in shell helpers and test scripts.
+elif
